@@ -1,0 +1,798 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Club Registration, Authorization & Assessment | NYU</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+    <!-- Header -->
+    <header class="site-header">
+        <div class="container">
+            <div class="header-content">
+                <div class="nyu-branding">
+                    <div class="nyu-logo">NYU</div>
+                    <div class="site-title">
+                        <h1>Club Registration, Authorization & Assessment</h1>
+                        <p class="subtitle">Supporting Student Organization Excellence & Innovation at NYU</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Navigation -->
+    <nav class="main-nav">
+        <div class="container">
+            <ul class="nav-links">
+                <li><a href="#home" class="nav-link active" data-section="home">Home</a></li>
+                <li><a href="#assessment" class="nav-link" data-section="assessment">Club Assessment</a></li>
+                <li><a href="#registration" class="nav-link" data-section="registration">Registration & Authorization</a></li>
+                <li><a href="#add-change" class="nav-link" data-section="add-change">Add or Change a Club</a></li>
+                <li><a href="#multi-school" class="nav-link" data-section="multi-school">Multi-School Authorization</a></li>
+                <li><a href="#resources" class="nav-link" data-section="resources">Resources</a></li>
+                <li><a href="#forms" class="nav-link" data-section="forms">Forms</a></li>
+                <li><a href="#training" class="nav-link" data-section="training">Training</a></li>
+                <li><a href="#explainer" class="nav-link" data-section="explainer">Explainer</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Main Content -->
+    <main class="main-content">
+        <!-- Home Section -->
+        <section id="home" class="section active">
+            <div class="container">
+                <!-- Hero Section -->
+                <div class="hero-section">
+                    <h2>Club Registration, Authorization & Assessment</h2>
+                    <p class="hero-description">
+                        Welcome to the hub designed to support NYU's mission to grow the excellence of student organizations through exceptional and innovative club offerings. It doesn't matter if you're here to add or change a club, learn the ins-and-outs of multi-school authorization, start a club assessment plan or check up on NYU's registration credentials. We're here for one reason — to help grow the excellence of NYU student organizations by directly helping you accomplish your goals as quickly and easily as possible.
+                    </p>
+                </div>
+
+                <!-- Start Here Section -->
+                <div class="start-here-section">
+                    <h3>Start Here</h3>
+                    <div class="start-here-grid">
+                        <div class="start-card" data-section="assessment">
+                            <h4>Club Assessment</h4>
+                            <p>Tools and resources for evaluating club activities and member engagement to ensure continuous improvement and excellence.</p>
+                            <button class="btn btn--primary">Learn More</button>
+                        </div>
+                        <div class="start-card" data-section="registration">
+                            <h4>Registration & Authorization</h4>
+                            <p>Information about club registration requirements, Student Activities Office oversight, and maintaining good standing.</p>
+                            <button class="btn btn--primary">Learn More</button>
+                        </div>
+                        <div class="start-card" data-section="add-change">
+                            <h4>Add or Change a Club</h4>
+                            <p>Step-by-step guidance for creating new clubs or modifying existing organizations through the approval process.</p>
+                            <button class="btn btn--primary">Learn More</button>
+                        </div>
+                        <div class="start-card" data-section="multi-school">
+                            <h4>Multi-School Authorization</h4>
+                            <p>Requirements and procedures for clubs operating across multiple NYU schools and international campuses.</p>
+                            <button class="btn btn--primary">Learn More</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Newsletter Signup -->
+                <div class="newsletter-section">
+                    <h3>Stay Updated</h3>
+                    <p>Get the latest updates on club registration requirements and best practices.</p>
+                    <button class="btn btn--secondary" id="newsletterBtn">Sign Up for Newsletter</button>
+                </div>
+
+                <!-- Here to Help Section -->
+                <div class="help-section">
+                    <h3>Here to Help</h3>
+                    <div class="help-content">
+                        <div class="office-info">
+                            <h4>The Office of Club Registration & Assessment (OCRA)</h4>
+                            <p>OCRA serves as NYU's liaison to the Student Activities Office and various school-based organizations regarding club registration, authorization, and assessment. We provide support, resources, and guidance to ensure all student organizations meet NYU's standards of excellence and contribute meaningfully to campus life.</p>
+                            
+                            <div class="contact-info">
+                                <h5>Contact Information</h5>
+                                <p><strong>Email:</strong> <a href="mailto:ocra@nyu.edu">ocra@nyu.edu</a></p>
+                                <p><strong>Phone:</strong> 212-998-2310</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Club Assessment Section -->
+        <section id="assessment" class="section">
+            <div class="container">
+                <div class="page-header">
+                    <h2>Club Assessment</h2>
+                </div>
+                
+                <div class="content-section">
+                    <p>Club assessment is the process of using evidence to understand and improve learning and engagement in student organizations. At its core, it is a collaborative form of research designed to answer one simple question—did members learn what they should have upon participating in the club? Most important, assessment provides club leaders with diagnostic information about gaps in member engagement that can be used to tailor efforts for program and activity improvement.</p>
+                    
+                    <h3>Assessment at NYU</h3>
+                    <ul class="assessment-requirements">
+                        <li>Clubs are encouraged to select assessment and reporting methods appropriate for their activities</li>
+                        <li>Clubs summarize their data, results, and how they are using the findings in an annual report submitted to their School's Club liaison</li>
+                        <li>School liaisons serve on the NYU Club Assessment Council and meet regularly to discuss progress with club assessment and assessment best practices</li>
+                    </ul>
+                    
+                    <h3>How Do You Assess a Club?</h3>
+                    <div class="assessment-steps">
+                        <div class="step-card">
+                            <div class="step-number">STEP 1</div>
+                            <h4>Defining Club Learning Outcomes</h4>
+                            <p>What should members know or be able to do upon participation in the club?</p>
+                        </div>
+                        <div class="step-card">
+                            <div class="step-number">STEP 2</div>
+                            <h4>Collecting Data & Evaluating Outcomes</h4>
+                            <p>Where in the club activities should evidence of member learning be collected?</p>
+                        </div>
+                        <div class="step-card">
+                            <div class="step-number">STEP 3</div>
+                            <h4>Reporting Findings & Using Evidence</h4>
+                            <p>What changes need to take place to ensure members are learning what they should?</p>
+                        </div>
+                    </div>
+                    
+                    <div class="contact-section">
+                        <h3>Contact Information</h3>
+                        <p>For questions about club assessment, contact OCRA at <a href="mailto:ocra@nyu.edu">ocra@nyu.edu</a> or 212-998-2310.</p>
+                    </div>
+                    
+                    <div class="resources-section">
+                        <h3>Additional Resources</h3>
+                        <ul>
+                            <li><a href="#" target="_blank">Club Assessment Matrix Template</a></li>
+                            <li><a href="#" target="_blank">Annual Report Guidelines</a></li>
+                            <li><a href="#" target="_blank">Best Practices Guide</a></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Registration Section -->
+        <section id="registration" class="section">
+            <div class="container">
+                <div class="page-header">
+                    <h2>Registration</h2>
+                </div>
+                
+                <div class="content-section">
+                    <p>New York University clubs are registered organizations and members of the NYU Student Activities system. NYU's registration status is registration reaffirmed. The Student Activities Office's most recent action on club registration status was to reaffirm registration. Student Activities is the institutional registering body recognized by NYU Administration and the Board of Trustees.</p>
+                    
+                    <h3>Registration at NYU</h3>
+                    <div class="registration-info">
+                        <h4>NYU Student Activities Office</h4>
+                        <p><strong>Address:</strong> Kimmel Center for University Life<br>
+                        60 Washington Square South<br>
+                        New York, NY 10012</p>
+                        <p><strong>Phone:</strong> (212) 998-4900</p>
+                    </div>
+                    
+                    <h3>Self-Assessment at NYU</h3>
+                    <p>Club registration is subject to review every two years, when clubs must demonstrate ongoing organizational compliance with NYU standards of operation. This entails the preparation of a self-assessment report and a review by the Student Activities team. Clubs also annually submit data on member engagement and organizational results in the annual club update.</p>
+                    
+                    <h3>Additional Campuses and Global Sites</h3>
+                    <p>For clubs operating at NYU Abu Dhabi, NYU Shanghai, or other global academic centers, additional registration requirements may apply. Contact OCRA for specific guidance on multi-campus club registration.</p>
+                    
+                    <div class="contact-section">
+                        <h3>Contact Information</h3>
+                        <p>For questions about registration, contact OCRA at <a href="mailto:ocra@nyu.edu">ocra@nyu.edu</a> or 212-998-2310.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Add or Change Club Section -->
+        <section id="add-change" class="section">
+            <div class="container">
+                <div class="page-header">
+                    <h2>Add or Change a Club</h2>
+                </div>
+                
+                <div class="content-section">
+                    <p>The process for adding a new club or making changes to one that already exists can be complicated, with nuanced differences depending on the type and focus of the organization. We're here to help you navigate this process as easily and successfully as possible.</p>
+                    
+                    <h3>Process Overview</h3>
+                    <div class="process-steps">
+                        <div class="process-step">
+                            <div class="step-number">1</div>
+                            <div class="step-content">
+                                <h4>School Approvals</h4>
+                                <p>Obtain & document all necessary school specific approvals | Timeline varies per school.</p>
+                            </div>
+                        </div>
+                        <div class="process-step">
+                            <div class="step-number">2</div>
+                            <div class="step-content">
+                                <h4>OCRA Consultation</h4>
+                                <p>Contact OCRA to schedule a brief consultation | Timeline varies per school.</p>
+                            </div>
+                        </div>
+                        <div class="process-step">
+                            <div class="step-number">3</div>
+                            <div class="step-content">
+                                <h4>Committee Approval</h4>
+                                <p>If required, obtain Student Activities Committee approval | Allow 2-4 months.</p>
+                            </div>
+                        </div>
+                        <div class="process-step">
+                            <div class="step-number">4</div>
+                            <div class="step-content">
+                                <h4>OCRA Review</h4>
+                                <p>Submit completed proposal to OCRA for review and submission to Student Activities | Allow 1-2 months.</p>
+                            </div>
+                        </div>
+                        <div class="process-step">
+                            <div class="step-number">5</div>
+                            <div class="step-content">
+                                <h4>Student Activities Review</h4>
+                                <p>Student Activities reviews proposal for approval | Allow 2-4 months.</p>
+                            </div>
+                        </div>
+                        <div class="process-step">
+                            <div class="step-number">6</div>
+                            <div class="step-content">
+                                <h4>NYU Processing</h4>
+                                <p>Internal NYU processing | Allow 1-2 weeks following Student Activities approval.</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <h3>Pick Your Club</h3>
+                    <div class="club-types">
+                        <div class="club-type-card">
+                            <h4>Academic Club</h4>
+                            <p>Organizations focused on academic disciplines, research, or scholarly activities.</p>
+                        </div>
+                        <div class="club-type-card">
+                            <h4>Professional Club</h4>
+                            <p>Career-oriented organizations for professional development and networking.</p>
+                        </div>
+                        <div class="club-type-card">
+                            <h4>Cultural Club</h4>
+                            <p>Organizations celebrating cultural heritage and promoting diversity.</p>
+                        </div>
+                        <div class="club-type-card">
+                            <h4>Recreational Club</h4>
+                            <p>Sports, hobbies, and recreational activity organizations.</p>
+                        </div>
+                        <div class="club-type-card">
+                            <h4>Service Club</h4>
+                            <p>Community service and volunteer-focused organizations.</p>
+                        </div>
+                    </div>
+                    
+                    <div class="contact-section">
+                        <h3>Contact Information</h3>
+                        <p>For questions about adding or changing clubs, contact OCRA at <a href="mailto:ocra@nyu.edu">ocra@nyu.edu</a> or 212-998-2310.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Multi-School Authorization Section -->
+        <section id="multi-school" class="section">
+            <div class="container">
+                <div class="page-header">
+                    <h2>Multi-School Authorization</h2>
+                </div>
+                
+                <div class="content-section">
+                    <p>Requesting school approval for activities across multiple NYU schools is referred to as multi-school authorization. If you have a club or program with any activity occurring across multiple NYU schools, you will need to obtain multi-school authorization from each affected school. This website will provide guidance on the types of activities approved, and those that may require additional authorization.</p>
+                    
+                    <h3>School Authorization Overview</h3>
+                    <div class="authorization-overview">
+                        <div class="overview-item">
+                            <h4>Cross-School Activity Agreement (CSAA)</h4>
+                            <p>Required documentation for clubs operating across multiple schools within the NYU system.</p>
+                        </div>
+                        <div class="overview-item">
+                            <h4>Triggering Scenarios</h4>
+                            <p>Understanding what types of activities require multi-school authorization and compliance measures.</p>
+                        </div>
+                        <div class="overview-item">
+                            <h4>Maintaining Compliance</h4>
+                            <p>How we collect and report data, meeting schedules, and ongoing compliance requirements.</p>
+                        </div>
+                    </div>
+                    
+                    <div class="contact-section">
+                        <h3>Contact Information</h3>
+                        <p>For questions about multi-school authorization, contact OCRA at <a href="mailto:ocra@nyu.edu">ocra@nyu.edu</a> or 212-998-2310.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Resources Section -->
+        <section id="resources" class="section">
+            <div class="container">
+                <div class="page-header">
+                    <h2>Resources</h2>
+                </div>
+                
+                <div class="content-section">
+                    <h3>Downloadable Templates</h3>
+                    <div class="templates-grid">
+                        <div class="template-card">
+                            <h4>Model Constitution Template</h4>
+                            <p>Standard template for creating club constitutions that meet NYU requirements.</p>
+                            <button class="btn btn--outline download-template" data-template="constitution">Download Template</button>
+                        </div>
+                        <div class="template-card">
+                            <h4>Budget Worksheet</h4>
+                            <p>Comprehensive budget planning tool for club financial management.</p>
+                            <button class="btn btn--outline download-template" data-template="budget">Download Template</button>
+                        </div>
+                        <div class="template-card">
+                            <h4>Event Planning Guide</h4>
+                            <p>Step-by-step guide for organizing successful club events and activities.</p>
+                            <button class="btn btn--outline download-template" data-template="event">Download Template</button>
+                        </div>
+                        <div class="template-card">
+                            <h4>Assessment Matrix</h4>
+                            <p>Framework for evaluating club effectiveness and member engagement.</p>
+                            <button class="btn btn--outline download-template" data-template="assessment">Download Template</button>
+                        </div>
+                    </div>
+
+                    <h3>Frequently Asked Questions</h3>
+                    <div class="faq-accordion">
+                        <div class="faq-item">
+                            <button class="faq-question">How many members are required to start a club?</button>
+                            <div class="faq-answer">At least 12 current NYU students.</div>
+                        </div>
+                        <div class="faq-item">
+                            <button class="faq-question">Do we need a faculty advisor?</button>
+                            <div class="faq-answer">Yes, every club must secure a faculty or staff advisor.</div>
+                        </div>
+                        <div class="faq-item">
+                            <button class="faq-question">What GPA is needed for officers?</button>
+                            <div class="faq-answer">Undergrads 2.3+, Graduates 3.0+.</div>
+                        </div>
+                        <div class="faq-item">
+                            <button class="faq-question">How often do clubs submit assessment reports?</button>
+                            <div class="faq-answer">Annually at the end of spring semester.</div>
+                        </div>
+                        <div class="faq-item">
+                            <button class="faq-question">Can my club get funding?</button>
+                            <div class="faq-answer">Clubs may apply for funding after active status via Student Activities.</div>
+                        </div>
+                        <div class="faq-item">
+                            <button class="faq-question">Are events off-campus allowed?</button>
+                            <div class="faq-answer">Yes with proper risk assessment and approval.</div>
+                        </div>
+                        <div class="faq-item">
+                            <button class="faq-question">What names are restricted?</button>
+                            <div class="faq-answer">Words like 'Office', 'Department', 'Center' are prohibited.</div>
+                        </div>
+                        <div class="faq-item">
+                            <button class="faq-question">How long does approval take?</button>
+                            <div class="faq-answer">Typically 2-4 months depending on review cycles.</div>
+                        </div>
+                        <div class="faq-item">
+                            <button class="faq-question">Can alumni join clubs?</button>
+                            <div class="faq-answer">Clubs must be student-run but may include alumni as non-voting members.</div>
+                        </div>
+                        <div class="faq-item">
+                            <button class="faq-question">Do we need insurance for events?</button>
+                            <div class="faq-answer">High-risk events may require additional insurance; consult OCRA.</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Forms Section -->
+        <section id="forms" class="section">
+            <div class="container">
+                <div class="page-header">
+                    <h2>Interactive Forms</h2>
+                </div>
+                
+                <div class="content-section">
+                    <div class="forms-grid">
+                        <!-- New Club Application Form -->
+                        <div class="form-container">
+                            <h3>New Club Application</h3>
+                            <form id="clubApplicationForm" class="form-section">
+                                <div class="form-group">
+                                    <label class="form-label" for="clubName">Club Name</label>
+                                    <input type="text" id="clubName" class="form-control" required>
+                                </div>
+                                <div class="form-group">
+                                    <label class="form-label" for="clubDescription">Club Description</label>
+                                    <textarea id="clubDescription" class="form-control" rows="4" required></textarea>
+                                </div>
+                                <div class="form-group">
+                                    <label class="form-label" for="clubType">Club Type</label>
+                                    <select id="clubType" class="form-control" required>
+                                        <option value="">Select Club Type</option>
+                                        <option value="Academic">Academic</option>
+                                        <option value="Professional">Professional</option>
+                                        <option value="Cultural">Cultural</option>
+                                        <option value="Recreational">Recreational</option>
+                                        <option value="Service">Service</option>
+                                    </select>
+                                </div>
+                                <div class="form-group">
+                                    <label class="form-label" for="presidentName">President Name</label>
+                                    <input type="text" id="presidentName" class="form-control" required>
+                                </div>
+                                <div class="form-group">
+                                    <label class="form-label" for="presidentEmail">President Email</label>
+                                    <input type="email" id="presidentEmail" class="form-control" required>
+                                </div>
+                                <div class="form-group">
+                                    <label class="form-label" for="advisorName">Faculty Advisor Name</label>
+                                    <input type="text" id="advisorName" class="form-control" required>
+                                </div>
+                                <button type="submit" class="btn btn--primary">Generate Application PDF</button>
+                            </form>
+                        </div>
+
+                        <!-- Constitution Builder Form -->
+                        <div class="form-container">
+                            <h3>Constitution Builder</h3>
+                            <form id="constitutionForm" class="form-section">
+                                <div class="form-group">
+                                    <label class="form-label" for="orgName">Organization Name</label>
+                                    <input type="text" id="orgName" class="form-control" required>
+                                </div>
+                                <div class="form-group">
+                                    <label class="form-label" for="purpose">Purpose Statement</label>
+                                    <textarea id="purpose" class="form-control" rows="3" required></textarea>
+                                </div>
+                                <div class="form-group">
+                                    <label class="form-label" for="membershipReq">Membership Requirements</label>
+                                    <textarea id="membershipReq" class="form-control" rows="3" required></textarea>
+                                </div>
+                                <div class="form-group">
+                                    <label class="form-label" for="meetingFreq">Meeting Frequency</label>
+                                    <select id="meetingFreq" class="form-control" required>
+                                        <option value="">Select Frequency</option>
+                                        <option value="Weekly">Weekly</option>
+                                        <option value="Bi-weekly">Bi-weekly</option>
+                                        <option value="Monthly">Monthly</option>
+                                        <option value="As needed">As needed</option>
+                                    </select>
+                                </div>
+                                <div class="form-group">
+                                    <label class="form-label" for="officerRoles">Officer Roles (comma separated)</label>
+                                    <input type="text" id="officerRoles" class="form-control" placeholder="President, Vice President, Secretary, Treasurer" required>
+                                </div>
+                                <button type="submit" class="btn btn--primary">Generate Constitution PDF</button>
+                            </form>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Training Modules Section -->
+        <section id="training" class="section">
+            <div class="container">
+                <div class="page-header">
+                    <h2>Training Modules</h2>
+                </div>
+                
+                <div class="content-section">
+                    <p>Develop your club leadership skills with our comprehensive training modules designed specifically for NYU student organizations.</p>
+                    
+                    <div class="modules-grid">
+                        <div class="module-card" data-module="recruitment">
+                            <div class="module-thumbnail">
+                                <div class="thumbnail-placeholder">📢</div>
+                            </div>
+                            <h4>Recruitment 101</h4>
+                            <p>Strategies to attract and retain diverse members.</p>
+                            <button class="btn btn--outline">View Module</button>
+                        </div>
+                        
+                        <div class="module-card" data-module="inclusive">
+                            <div class="module-thumbnail">
+                                <div class="thumbnail-placeholder">🤝</div>
+                            </div>
+                            <h4>Inclusive Programming</h4>
+                            <p>Design events that welcome all students.</p>
+                            <button class="btn btn--outline">View Module</button>
+                        </div>
+                        
+                        <div class="module-card" data-module="budget">
+                            <div class="module-thumbnail">
+                                <div class="thumbnail-placeholder">💰</div>
+                            </div>
+                            <h4>Budget Management</h4>
+                            <p>How to plan and track club finances effectively.</p>
+                            <button class="btn btn--outline">View Module</button>
+                        </div>
+                        
+                        <div class="module-card" data-module="assessment">
+                            <div class="module-thumbnail">
+                                <div class="thumbnail-placeholder">📊</div>
+                            </div>
+                            <h4>Assessment Basics</h4>
+                            <p>Measure club impact using data-driven methods.</p>
+                            <button class="btn btn--outline">View Module</button>
+                        </div>
+                        
+                        <div class="module-card" data-module="safety">
+                            <div class="module-thumbnail">
+                                <div class="thumbnail-placeholder">🛡️</div>
+                            </div>
+                            <h4>Event Safety</h4>
+                            <p>Risk management and emergency planning for club activities.</p>
+                            <button class="btn btn--outline">View Module</button>
+                        </div>
+                        
+                        <div class="module-card" data-module="leadership">
+                            <div class="module-thumbnail">
+                                <div class="thumbnail-placeholder">👥</div>
+                            </div>
+                            <h4>Leadership Development</h4>
+                            <p>Build skills for effective officer teams.</p>
+                            <button class="btn btn--outline">View Module</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Explainer Section (renamed from Recruiter) -->
+        <section id="explainer" class="section">
+            <div class="container">
+                <div class="page-header">
+                    <h2>Platform Explainer</h2>
+                </div>
+                
+                <div class="content-section">
+                    <h3>Platform Architecture & User Flow</h3>
+                    <div class="pipeline-diagram">
+                        <svg viewBox="0 0 800 400" class="pipeline-svg">
+                            <defs>
+                                <marker id="arrowhead" markerWidth="10" markerHeight="7" refX="10" refY="3.5" orient="auto">
+                                    <polygon points="0 0, 10 3.5, 0 7" fill="#57068c"/>
+                                </marker>
+                            </defs>
+                            
+                            <!-- Pipeline Steps -->
+                            <rect x="20" y="50" width="100" height="60" rx="8" fill="#f8f9fa" stroke="#57068c" stroke-width="2"/>
+                            <text x="70" y="85" text-anchor="middle" fill="#57068c" font-weight="600">Idea</text>
+                            
+                            <rect x="150" y="50" width="100" height="60" rx="8" fill="#f8f9fa" stroke="#57068c" stroke-width="2"/>
+                            <text x="200" y="85" text-anchor="middle" fill="#57068c" font-weight="600">Assessment</text>
+                            
+                            <rect x="280" y="50" width="100" height="60" rx="8" fill="#f8f9fa" stroke="#57068c" stroke-width="2"/>
+                            <text x="330" y="85" text-anchor="middle" fill="#57068c" font-weight="600">Forms</text>
+                            
+                            <rect x="410" y="50" width="100" height="60" rx="8" fill="#f8f9fa" stroke="#57068c" stroke-width="2"/>
+                            <text x="460" y="85" text-anchor="middle" fill="#57068c" font-weight="600">Compliance</text>
+                            
+                            <rect x="540" y="50" width="100" height="60" rx="8" fill="#f8f9fa" stroke="#57068c" stroke-width="2"/>
+                            <text x="590" y="85" text-anchor="middle" fill="#57068c" font-weight="600">Launch</text>
+                            
+                            <rect x="670" y="50" width="100" height="60" rx="8" fill="#f8f9fa" stroke="#57068c" stroke-width="2"/>
+                            <text x="720" y="70" text-anchor="middle" fill="#57068c" font-weight="600">Continuous</text>
+                            <text x="720" y="95" text-anchor="middle" fill="#57068c" font-weight="600">Improvement</text>
+                            
+                            <!-- Arrows -->
+                            <line x1="120" y1="80" x2="150" y2="80" stroke="#57068c" stroke-width="2" marker-end="url(#arrowhead)"/>
+                            <line x1="250" y1="80" x2="280" y2="80" stroke="#57068c" stroke-width="2" marker-end="url(#arrowhead)"/>
+                            <line x1="380" y1="80" x2="410" y2="80" stroke="#57068c" stroke-width="2" marker-end="url(#arrowhead)"/>
+                            <line x1="510" y1="80" x2="540" y2="80" stroke="#57068c" stroke-width="2" marker-end="url(#arrowhead)"/>
+                            <line x1="640" y1="80" x2="670" y2="80" stroke="#57068c" stroke-width="2" marker-end="url(#arrowhead)"/>
+                            
+                            <!-- Support Elements -->
+                            <rect x="150" y="150" width="100" height="40" rx="4" fill="#e8f4fd" stroke="#2196f3" stroke-width="1"/>
+                            <text x="200" y="175" text-anchor="middle" fill="#1976d2" font-size="12">Resources</text>
+                            
+                            <rect x="280" y="150" width="100" height="40" rx="4" fill="#f3e5f5" stroke="#9c27b0" stroke-width="1"/>
+                            <text x="330" y="175" text-anchor="middle" fill="#7b1fa2" font-size="12">Training</text>
+                            
+                            <rect x="410" y="150" width="100" height="40" rx="4" fill="#e8f5e8" stroke="#4caf50" stroke-width="1"/>
+                            <text x="460" y="175" text-anchor="middle" fill="#388e3c" font-size="12">PDF Generation</text>
+                            
+                            <!-- Feedback Loop -->
+                            <path d="M 720 110 Q 750 140 750 200 Q 750 260 400 260 Q 200 260 200 230" stroke="#ff9800" stroke-width="2" fill="none" marker-end="url(#arrowhead)"/>
+                            <text x="500" y="280" text-anchor="middle" fill="#f57c00" font-size="12">Continuous Feedback Loop</text>
+                        </svg>
+                    </div>
+
+                    <!-- UI Mockup Images -->
+                    <h3>Platform Interface Design</h3>
+                    <div class="ui-mockups">
+                        <div class="mockup-grid">
+                            <div class="mockup-card">
+                                <h4>Desktop Platform Interface</h4>
+                                <div class="mockup-image-container">
+                                    <img src="https://user-gen-media-assets.s3.amazonaws.com/seedream_images/deb49ef1-b253-4f8b-9c1c-a1d3439b4591.png" alt="Desktop UI mockup of the club platform" class="mockup-image" loading="lazy"/>
+                                </div>
+                                <p>Comprehensive desktop interface showcasing the full platform capabilities with rich navigation and detailed form interactions.</p>
+                            </div>
+                            <div class="mockup-card">
+                                <h4>Mobile Wizard Experience</h4>
+                                <div class="mockup-image-container">
+                                    <img src="https://user-gen-media-assets.s3.amazonaws.com/seedream_images/71785ad7-0eef-4401-b873-c05f8b8cba90.png" alt="Mobile wizard mockup" class="mockup-image" loading="lazy"/>
+                                </div>
+                                <p>Streamlined mobile experience featuring step-by-step wizard interface for club registration and form completion on-the-go.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Newsletter Analytics -->
+                    <div class="newsletter-analytics">
+                        <h3>Newsletter Engagement Tracking</h3>
+                        <div class="analytics-panel">
+                            <div class="analytics-header">
+                                <h4>Newsletter Performance Metrics</h4>
+                                <p>Real-time tracking of newsletter subscriptions and engagement across the platform.</p>
+                            </div>
+                            <div class="metrics-grid">
+                                <div class="metric-card">
+                                    <div class="metric-number">1,240</div>
+                                    <div class="metric-label">Total Views</div>
+                                </div>
+                                <div class="metric-card">
+                                    <div class="metric-number">86</div>
+                                    <div class="metric-label">PDF Downloads</div>
+                                </div>
+                                <div class="metric-card">
+                                    <div class="metric-number">42</div>
+                                    <div class="metric-label">Newsletter Signups</div>
+                                </div>
+                                <div class="metric-card">
+                                    <div class="metric-number">94%</div>
+                                    <div class="metric-label">Open Rate</div>
+                                </div>
+                            </div>
+                            <div class="chart-container" style="position: relative; height: 300px;">
+                                <canvas id="newsletterChart"></canvas>
+                            </div>
+                        </div>
+                    </div>
+
+                    <h3>JD-Aligned Features</h3>
+                    <div class="jd-features">
+                        <div class="feature-mapping">
+                            <h4>UX Analysis & Communications</h4>
+                            <ul>
+                                <li>Intuitive navigation with clear user journey mapping</li>
+                                <li>Responsive design accommodating multiple device types</li>
+                                <li>Interactive forms with real-time validation feedback</li>
+                                <li>Accessibility compliance ensuring inclusive user experience</li>
+                            </ul>
+                        </div>
+                        
+                        <div class="feature-mapping">
+                            <h4>Content Generation & Management</h4>
+                            <ul>
+                                <li>Dynamic PDF generation with NYU branding</li>
+                                <li>Template-based document creation system</li>
+                                <li>FAQ accordion with searchable content</li>
+                                <li>Training module content delivery system</li>
+                            </ul>
+                        </div>
+                        
+                        <div class="feature-mapping">
+                            <h4>Engagement Tracking & Analytics</h4>
+                            <ul>
+                                <li>Real-time metrics dashboard with engagement statistics</li>
+                                <li>Newsletter signup conversion tracking</li>
+                                <li>Form completion and PDF download analytics</li>
+                                <li>User journey progression monitoring</li>
+                            </ul>
+                        </div>
+                        
+                        <div class="feature-mapping">
+                            <h4>Process Optimization</h4>
+                            <ul>
+                                <li>Streamlined club registration workflow</li>
+                                <li>Automated compliance checking mechanisms</li>
+                                <li>Resource accessibility improvement initiatives</li>
+                                <li>Multi-stakeholder communication facilitation</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <h3>Technical Implementation</h3>
+                    <div class="tech-overview">
+                        <div class="tech-stack">
+                            <h4>Frontend Technologies</h4>
+                            <ul>
+                                <li>Vanilla JavaScript for interactive functionality</li>
+                                <li>Chart.js for data visualization</li>
+                                <li>jsPDF for client-side PDF generation</li>
+                                <li>CSS Grid and Flexbox for responsive layouts</li>
+                            </ul>
+                        </div>
+                        
+                        <div class="performance-metrics">
+                            <h4>Performance Considerations</h4>
+                            <ul>
+                                <li>Optimized asset loading with CDN integration</li>
+                                <li>Accessible design following WCAG guidelines</li>
+                                <li>Mobile-first responsive design approach</li>
+                                <li>Progressive enhancement methodology</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Newsletter Modal -->
+    <div id="newsletterModal" class="modal hidden">
+        <div class="modal-overlay">
+            <div class="modal-content">
+                <button class="modal-close">&times;</button>
+                <h3>Newsletter Signup</h3>
+                <form id="newsletterForm">
+                    <div class="form-group">
+                        <label class="form-label" for="newsletterEmail">Email Address</label>
+                        <input type="email" id="newsletterEmail" class="form-control" required>
+                    </div>
+                    <div class="form-group">
+                        <label class="form-label" for="newsletterName">Name (Optional)</label>
+                        <input type="text" id="newsletterName" class="form-control">
+                    </div>
+                    <button type="submit" class="btn btn--primary">Subscribe</button>
+                </form>
+            </div>
+        </div>
+    </div>
+
+    <!-- Training Module Modal -->
+    <div id="moduleModal" class="modal hidden">
+        <div class="modal-overlay">
+            <div class="modal-content">
+                <button class="modal-close">&times;</button>
+                <div id="moduleContent">
+                    <!-- Content will be dynamically inserted -->
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Toast Notification -->
+    <div id="toast" class="toast hidden">
+        <div class="toast-content">
+            <span id="toastMessage"></span>
+            <button id="toastClose">&times;</button>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="site-footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h4>Office of Club Registration & Assessment (OCRA)</h4>
+                    <p>OCRA serves as NYU's liaison to the Student Activities Office and various school-based organizations regarding club registration, authorization, and assessment.</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Contact</h4>
+                    <p><strong>Email:</strong> <a href="mailto:ocra@nyu.edu">ocra@nyu.edu</a></p>
+                    <p><strong>Phone:</strong> 212-998-2310</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 New York University. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="app.js"></script>
+</body>
+</html>
